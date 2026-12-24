@@ -6,6 +6,19 @@ It has the terminal with the big letters and its interior, the old white buildin
 
 There are no static aircraft: the stands are free for yours.
 
+## Screenshots
+
+Taken in X-Plane.
+
+![Terminal from the apron](screenshots/01_terminal_from_the_apron.jpg)
+
+| | |
+|---|---|
+| ![Apron from above (the Cessna is not part of the scenery)](screenshots/02_apron_from_above.jpg)<br>Apron from above (the Cessna is not part of the scenery) | ![Terminal and car park](screenshots/03_terminal_and_car_park.jpg)<br>Terminal and car park |
+| ![Check-in hall](screenshots/04_check_in_hall.jpg)<br>Check-in hall | ![Fire station and truck 124](screenshots/05_fire_station.jpg)<br>Fire station and truck 124 |
+| ![INVERSA and Avianca ground equipment](screenshots/06_ground_equipment.jpg)<br>INVERSA and Avianca ground equipment | ![Threshold 04 and the backtrack line](screenshots/07_threshold_04.jpg)<br>Threshold 04 and the backtrack line |
+| ![Taxiway A and the runway](screenshots/08_taxiway_a_and_runway.jpg)<br>Taxiway A and the runway | ![Threshold 22](screenshots/09_threshold_22.jpg)<br>Threshold 22 |
+
 ## Download
 
 | Simulator | File |
@@ -30,7 +43,7 @@ In X-Plane 11 the lamps light the ground at night only with HDR on. The `README.
 
 ## Status
 
-An earlier build was tested in X-Plane 11 on 24 December 2026, and V1 corrects what was found there. V1 itself has not been seen in either simulator yet, and no build has been tested in X-Plane 12. If something looks wrong, open an [issue](https://github.com/William19D/skej-barrancabermeja-scenery/issues) with a screenshot and the file `Log.txt`.
+An earlier build was tested in X-Plane 11 on 24 December 2026, and V1 corrects what was found there. The screenshots above show those corrections in the simulator. There is no confirmed test in X-Plane 12 yet. If something looks wrong, open an [issue](https://github.com/William19D/skej-barrancabermeja-scenery/issues) with a screenshot and the file `Log.txt`.
 
 ## What is in this repository
 
