@@ -12,7 +12,7 @@ INSTALL
 
 STATUS
 An earlier build was tested in X-Plane 11 on 24 December 2026. Version {{VERSION}} corrects what was found there and passes every automatic
-check, but has not been seen in the simulator yet.
+check. The page of the project has screenshots.
 
 AT NIGHT
 The lamps light the ground only with Settings > Graphics > Visual Effects at High (HDR).
@@ -38,6 +38,7 @@ ASSUMED (no photo shows it)
 - The room at the foot of the water tank and the height of the cistern beside it.
 - The letters S3 and S4: S1 and S2 are seen in a video of 2022; at the other two the same kind of mark is seen but cannot be read.
 - The turn of the backtrack line on the concrete pad.
+- The tyre mark at threshold 22: on the satellite image it is hardly visible. The one at 04 has the length and width seen there.
 - The picture on the billboard, which only carries the name of the airport.
 
 ROADS
