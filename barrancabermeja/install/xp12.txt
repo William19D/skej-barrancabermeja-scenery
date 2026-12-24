@@ -1,0 +1,49 @@
+{{ICAO}} - Yariguies Airport, Barrancabermeja, Colombia - X-Plane 12
+Version {{VERSION}}
+
+INSTALL
+1. Install these free libraries first. They are not included: they belong to their authors.
+{{LIBRARIES}}
+2. Remove or disable any other scenery of {{ICAO}} in Custom Scenery: both would be mixed.
+3. Copy the folder {{FOLDER}} into X-Plane 12/Custom Scenery. The result must be:
+     X-Plane 12/Custom Scenery/{{FOLDER}}/Earth nav data/apt.dat
+4. Start X-Plane 12 once and close it.
+5. Open Custom Scenery/scenery_packs.ini. {{FOLDER}} must be above Global Airports and above any orthophoto or mesh.
+
+STATUS
+Version {{VERSION}} passes every automatic check of the project, but nobody has reported a test in X-Plane 12 yet.
+
+WHAT TO SEE FIRST
+- The terminal and the tower from the apron, and the entrance from the car park; the interior can be seen through the glass.
+- Stands 4 and 5: the numbers lie over the yellow line and the stop marks read ATR42, ATR72, A318, A319 and A320.
+- The four pushback spots, S1 to S4: yellow discs of 1.5 m on the taxilane behind the stands.
+- The concrete of the apron: slabs of 5.0 by 3.56 m in one straight grid.
+- Threshold 04: the backtrack line passes between the 0 and the 4, turns on the pad and returns to the centre line.
+- The check-in desks with the logos of Avianca and Clic, and the garden in front of the letters.
+- The fire station with truck 124, and the blue INVERSA and red Avianca ground equipment.
+- Runway 04/22: 1,607 m between thresholds and 1,800 m of asphalt.
+
+NO AIRCRAFT
+The stands are free for yours.
+
+ASSUMED (no photo shows it)
+- The car park is level with the apron; the real one is 1 to 2 m higher.
+- Details of the fuel plant, height of the VOR and shape of the two weather masts.
+- The back of the old white building and some parts of the hall.
+- Walls and heights of the houses nearby; their plan and roof come from satellite images.
+- The room at the foot of the water tank and the height of the cistern beside it.
+- The letters S3 and S4: S1 and S2 are seen in a video of 2022; at the other two the same kind of mark is seen but cannot be read.
+- The turn of the backtrack line on the concrete pad.
+- The picture on the billboard, which only carries the name of the airport.
+
+ROADS
+The scenery hides the roads of the simulator inside the airport. If one still crosses it, open an issue with a screenshot (address below).
+
+IF SOMETHING LOOKS WRONG
+Open an issue with a screenshot and the file Log.txt: https://github.com/William19D/skej-barrancabermeja-scenery/issues
+
+CREDITS
+Models, textures and ground were made for this scenery. Dated photos, videos and satellite images were used only as reference and are not included.
+Names and logos of airlines and companies belong to their owners; they appear because they are at the real airport.
+Contains data from OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright
+Not for real navigation.

@@ -1,0 +1,572 @@
+[
+ {
+  "name": "s0",
+  "file": "satellite/s0.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.017234,-73.811143,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.81293439,
+     7.0184791
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80939059,
+     7.01584117
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.81293439,
+     7.01584117
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s1",
+  "file": "satellite/s1.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.019327,-73.809886,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.81167739,
+     7.0205721
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80813359,
+     7.01793417
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.81167739,
+     7.01793417
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s2",
+  "file": "satellite/s2.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.021421,-73.808628,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.81041939,
+     7.02266609
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80687559,
+     7.02002818
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.81041939,
+     7.02002818
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s3",
+  "file": "satellite/s3.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.023514,-73.807371,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80916239,
+     7.02475909
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80561859,
+     7.02212119
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80916239,
+     7.02212119
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s4",
+  "file": "satellite/s4.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.025607,-73.806114,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80790539,
+     7.02685208
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80436159,
+     7.02421419
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80790539,
+     7.02421419
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s5",
+  "file": "satellite/s5.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.027701,-73.804857,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80664839,
+     7.02894608
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80310459,
+     7.0263082
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80664839,
+     7.0263082
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s6",
+  "file": "satellite/s6.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.029794,-73.8036,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80539139,
+     7.03103907
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80184759,
+     7.0284012
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80539139,
+     7.0284012
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s7",
+  "file": "satellite/s7.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.031655,-73.802482,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80427339,
+     7.03290007
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.80072959,
+     7.03026221
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80427339,
+     7.03026221
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_a",
+  "file": "satellite/z20_a.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.024134,-73.808582,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80947769,
+     7.02475654
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8077058,
+     7.02343759
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80947769,
+     7.02343759
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_b",
+  "file": "satellite/z20_b.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.025142,-73.807977,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80887269,
+     7.02576454
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8071008,
+     7.0244456
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80887269,
+     7.0244456
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z21_a",
+  "file": "satellite/z21_a.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.024832,-73.808955,21z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80940285,
+     7.02514327
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8085169,
+     7.0244838
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80940285,
+     7.0244838
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z21_b",
+  "file": "satellite/z21_b.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.025336,-73.808652,21z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80909985,
+     7.02564727
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8082139,
+     7.0249878
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80909985,
+     7.0249878
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_d",
+  "file": "satellite/z20_d.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.025483,-73.80925,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.81014569,
+     7.02610554
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8083738,
+     7.0247866
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.81014569,
+     7.0247866
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_c",
+  "file": "satellite/z20_c.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.023173,-73.809265,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.81016069,
+     7.02379554
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8083888,
+     7.02247659
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.81016069,
+     7.02247659
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_h",
+  "file": "satellite/z20_h.jpg",
+  "date": "Google Maps, composite; (c) 2026 Airbus, CNES / Airbus, Maxar Technologies",
+  "source": "https://www.google.com/maps/@7.026,-73.8088,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -73.80969569,
+     7.02662254
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -73.8079238,
+     7.0253036
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -73.80969569,
+     7.0253036
+    ]
+   }
+  ]
+ }
+]
